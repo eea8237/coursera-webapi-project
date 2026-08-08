@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\litte\\Desktop\\coursera\\user-management-project\\UserManagementAPI\\UserManagementAPI.csproj": {}
+    "C:\\Users\\litte\\Desktop\\coursera\\user-management-project\\usermanagementapi\\UserManagementAPI.csproj": {}
   },
   "projects": {
-    "C:\\Users\\litte\\Desktop\\coursera\\user-management-project\\UserManagementAPI\\UserManagementAPI.csproj": {
+    "C:\\Users\\litte\\Desktop\\coursera\\user-management-project\\usermanagementapi\\UserManagementAPI.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\litte\\Desktop\\coursera\\user-management-project\\UserManagementAPI\\UserManagementAPI.csproj",
+        "projectUniqueName": "C:\\Users\\litte\\Desktop\\coursera\\user-management-project\\usermanagementapi\\UserManagementAPI.csproj",
         "projectName": "UserManagementAPI",
-        "projectPath": "C:\\Users\\litte\\Desktop\\coursera\\user-management-project\\UserManagementAPI\\UserManagementAPI.csproj",
+        "projectPath": "C:\\Users\\litte\\Desktop\\coursera\\user-management-project\\usermanagementapi\\UserManagementAPI.csproj",
         "packagesPath": "C:\\Users\\litte\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\litte\\Desktop\\coursera\\user-management-project\\UserManagementAPI\\obj\\",
+        "outputPath": "C:\\Users\\litte\\Desktop\\coursera\\user-management-project\\usermanagementapi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -50,6 +50,16 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Http": {
+              "target": "Package",
+              "version": "[2.3.11, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[10.0.10, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

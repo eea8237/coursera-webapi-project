@@ -1,0 +1,56 @@
+GET http://localhost:5071/
+
+###
+GET http://localhost:5071/users
+
+###
+GET http://localhost:5071/users/0
+
+###
+GET http://localhost:5071/users/1
+
+###
+POST http://localhost:5071/users
+Content-Type: application/json
+
+{
+    "id": 4,
+    "name": "donovan",
+    "email": "d@d.net"
+}
+
+###
+
+POST http://localhost:5071/users
+Content-Type: application/json
+
+{
+    "id":6,
+    "name": "woops",
+    "email": "bad@bad.mail"
+}
+
+###
+
+POST http://localhost:5071/users
+Content-Type: application/json
+
+{
+    "id":7,
+    "name": "evelyn",
+    "email": "evelyn@e.mail"
+}
+
+
+###
+PUT http://localhost:5071/users/7
+Content-Type: application/json
+
+{
+    "id":5,
+    "name": "evelyn",
+    "email": "evelyn@e.mail"
+}
+
+###
+DELETE http://localhost:5071/users/6
