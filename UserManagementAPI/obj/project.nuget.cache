@@ -1,12 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "UPY0QzeY6HY=",
+  "dgSpecHash": "3puJaAdJy68=",
   "success": true,
   "projectFilePath": "C:\\Users\\litte\\Desktop\\coursera\\user-management-project\\usermanagementapi\\UserManagementAPI.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\litte\\.nuget\\packages\\microsoft.aspnetcore.http\\2.3.11\\microsoft.aspnetcore.http.2.3.11.nupkg.sha512",
     "C:\\Users\\litte\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.10\\microsoft.aspnetcore.openapi.10.0.10.nupkg.sha512",
-    "C:\\Users\\litte\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+    "C:\\Users\\litte\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\litte\\.nuget\\packages\\serilog\\4.4.0\\serilog.4.4.0.nupkg.sha512"
   ],
   "logs": [
     {

@@ -1,16 +1,19 @@
 GET http://localhost:5071/
 
 ###
-GET http://localhost:5071/users
+GET http://localhost:5071/?validated=true
 
 ###
-GET http://localhost:5071/users/0
+GET http://localhost:5071/users?validated=true
 
 ###
-GET http://localhost:5071/users/1
+GET http://localhost:5071/users/0?validated=true
 
 ###
-POST http://localhost:5071/users
+GET http://localhost:5071/users/1?validated=true
+
+###
+POST http://localhost:5071/users?validated=true
 Content-Type: application/json
 
 {
@@ -21,7 +24,7 @@ Content-Type: application/json
 
 ###
 
-POST http://localhost:5071/users
+POST http://localhost:5071/users?validated=true
 Content-Type: application/json
 
 {
@@ -32,7 +35,7 @@ Content-Type: application/json
 
 ###
 
-POST http://localhost:5071/users
+POST http://localhost:5071/users?validated=true
 Content-Type: application/json
 
 {
@@ -43,7 +46,7 @@ Content-Type: application/json
 
 
 ###
-PUT http://localhost:5071/users/7
+PUT http://localhost:5071/users/7?validated=true
 Content-Type: application/json
 
 {
@@ -53,4 +56,14 @@ Content-Type: application/json
 }
 
 ###
-DELETE http://localhost:5071/users/6
+DELETE http://localhost:5071/users/6?validated=true
+
+###
+POST http://localhost:5071/users?validated=true
+Content-Type: application/json
+
+{
+    "id":"error",
+    "name": "um",
+    "email": "bad@ew.web"
+}

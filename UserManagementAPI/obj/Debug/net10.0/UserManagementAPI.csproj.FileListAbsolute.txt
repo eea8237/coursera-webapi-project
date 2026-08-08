@@ -31,3 +31,4 @@ C:\Users\litte\Desktop\coursera\user-management-project\usermanagementapi\obj\De
 C:\Users\litte\Desktop\coursera\user-management-project\usermanagementapi\obj\Debug\net10.0\UserManagementAPI.pdb
 C:\Users\litte\Desktop\coursera\user-management-project\usermanagementapi\obj\Debug\net10.0\UserManagementAPI.genruntimeconfig.cache
 C:\Users\litte\Desktop\coursera\user-management-project\usermanagementapi\obj\Debug\net10.0\ref\UserManagementAPI.dll
+C:\Users\litte\Desktop\coursera\user-management-project\usermanagementapi\bin\Debug\net10.0\Serilog.dll

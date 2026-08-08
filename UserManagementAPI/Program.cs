@@ -3,6 +3,47 @@ using UserManagementAPI.Models;
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
+// exception handling middleware
+app.Use(async (context, next) =>
+{
+    try
+    {
+        await next();
+    }
+    catch (Exception ex)
+    {
+        Console.WriteLine($"Error: {ex.Message}");
+
+        context.Response.StatusCode = 500;
+
+        await context.Response.WriteAsync("\"error\": \"unexpected server error.\"");
+    }
+});
+
+// validation middleware
+// if the request doesn't include a query parameter thingy then we'll say it's invalid
+app.Use(async (context, next) =>
+{
+    var valid = context.Request.Query["validated"] == "true";
+    if (!valid)
+    {
+        Console.WriteLine("unauthorized request.");
+        context.Response.StatusCode = 401;
+        await context.Response.WriteAsync("validation required");
+        return; // short circuit if invalid
+    }
+    await next();
+});
+
+// logging middleware
+app.Use(async (context, next) =>
+{
+    Console.WriteLine($"[{DateTime.Now}]: \n\tRequest Method: {context.Request.Method}" +
+                                         $"\n\tRequest Path: {context.Request.Path}");
+    await next();
+    Console.WriteLine($"\n\tResponse Status Code: {context.Response.StatusCode}");
+});
+
 // mock user data
 var users = User.SampleUsers;
 
